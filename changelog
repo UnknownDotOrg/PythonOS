@@ -11,3 +11,4 @@ Update 1.2 : Fixed the import system. You can use the import command with import
 Update 1.3: Added the update command.
 Update 1.4.1: Added an uninstall Bash script.
 Update 1.4.2: Fixed VERSION overwrite bug. Normally, the update command now works.
+Update 1.5: Added a temporary Christmas command and a "Merry Christmas!" text at startup of the OS.

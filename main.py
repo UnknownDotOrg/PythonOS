@@ -16,7 +16,7 @@ from random import randint
 
 import pkglib
 
-VERSION = "1.4.2"
+VERSION = "1.5"
 ACCOUNTS_FILE = "accounts.json"
 
 
@@ -392,6 +392,7 @@ print("PyTerminal loaded successfully.")
 time.sleep(1)
 print("Welcome to PythonOS.")
 print("Type 'help' for a list of available commands.")
+print("Merry Christmas!")
 
 while True:
     command = input("root@pythonos> ")
@@ -417,12 +418,13 @@ while True:
         print("what          - WHAT")
         print("pkglib        - PyOS PkgLib package manager (type 'pkglib help')")
         print("update        - Check GitHub for a newer PythonOS version")
+        print("christmas     - [TEMPORARY] I have no idea what to put in this command, so see for yourself.")
 
     elif command == "whoami":
         print("root")
 
     elif command == "about":
-        print("PythonOS v1.4.2")
+        print("PythonOS v1.5")
         print("PythonOS is powered by PyTerminal.")
         print("PythonOS made by UnknownDotOrg.")
 
@@ -548,6 +550,16 @@ while True:
 
     elif command == "pkglib" or command.startswith("pkglib "):
         pkglib.handle_command(command)
+
+    elif command == "christmas":
+        christmas_answer = input("Do you like Christmas? [y/n] ")
+
+        if christmas_answer == "y":
+            print("Cool! I like Christmas too!")
+        elif christmas_answer == "n":
+            print("It's okay! Everyone can like and not like things!")
+        else:
+            print("What did you say?")
 
     else:
         # Built-in commands above always take priority.
